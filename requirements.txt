@@ -1,0 +1,23 @@
+# Gunshot Audio Detection Project Requirements
+
+# Core ML and Audio Processing
+tensorflow>=2.10.0
+librosa>=0.9.0
+scikit-learn>=1.1.0
+
+# Data Manipulation and Visualization
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Audio File Support
+soundfile>=0.10.0
+audioread>=2.1.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional Utilities
+pathlib2>=2.3.0
